@@ -21,4 +21,4 @@ jobs:
           distribution: 'temurin'
           cache: gradle
       - name: Submit Dependency Snapshot
-        uses: gradle/actions/dependency-submission@50e97c2cd7a37755bbfafc9c5b7cafaece252f6e # v6.1.0
+        uses: gradle/actions/dependency-submission@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
